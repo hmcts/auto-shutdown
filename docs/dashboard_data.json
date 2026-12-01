@@ -1,17 +1,40 @@
 {
-  "last_updated": "2026-12-01T22:46:19.110Z",
+  "last_updated": "2026-12-01T22:47:04.993Z",
   "total_issues": 50,
   "data": [
     {
-      "id": 1600,
-      "title": "PCS deployments: skip AAT, Preview and PTL shutdown on 1 December",
+      "id": 1601,
+      "title": "PCS HDPI-9545: keep AAT, Preview and Jenkins up overnight on 1 December",
       "status": "auto-approved",
-      "created_at": "2026-12-01T19:34:27.000Z",
-      "updated_at": "2026-12-01T19:35:29.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1600",
+      "created_at": "2026-12-01T22:46:01.000Z",
+      "updated_at": "2026-12-01T22:46:52.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1601",
       "user": "banderous",
       "labels": [
         "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "PCS (Possession Claims Service)",
+      "environment": "AAT / Staging, Preview / Dev, PTL",
+      "start_date": "2026-12-01T00:00:00.000Z",
+      "end_date": "2026-12-01T00:00:00.000Z",
+      "justification": "for exclusion?",
+      "change_jira_id": "HDPI-9545",
+      "stay_on_late": "Yes",
+      "body": "### Change or Jira reference\n\nHDPI-9545\n\n### Justification for exclusion?\n\nKeep AAT / Staging, Preview / Dev and PTL (Jenkins) available after 11pm tonight for ongoing PCS deployments, PR builds and deployment checks. This supersedes the 11pm cutoff in #1600 for 1 December.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS (Possession Claims Service)\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n01-12-2026\n\n### Skip shutdown end date\n\n01-12-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n02-12-2026\n",
+      "cost": "£367.08"
+    },
+    {
+      "id": 1600,
+      "title": "PCS deployments: skip AAT, Preview and PTL shutdown on 1 December",
+      "status": "cancelled",
+      "created_at": "2026-12-01T19:34:27.000Z",
+      "updated_at": "2026-12-01T22:46:59.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1600",
+      "user": "banderous",
+      "labels": [
+        "auto-approved",
+        "cancel"
       ],
       "business_area": "CFT",
       "team_name": "PCS (Possession Claims Service)",
@@ -1088,28 +1111,6 @@
       "stay_on_late": "No",
       "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/wiki/spaces/PUBH/pages/273962399/Release+10.0.1+-+Crown+Advanced+List\n\n### Justification for exclusion?\n\nWe need to merge couple of PRs which will take some time to merge. We need lower to run end to end tests otherwise PR will be failed and we will not be able to deploy the code to PROD\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nCaTH\n\n### Environment\n\nAAT / Staging\n\n### Do you require a Bastion host to be powered on?\n\n- [x] Bastion host required?\n\n### Skip shutdown start date\n\n30-09-2026\n\n### Skip shutdown end date\n\n30-09-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n30-09-2026",
       "cost": "£23.51"
-    },
-    {
-      "id": 1542,
-      "title": "Keep Jenkins Up",
-      "status": "auto-approved",
-      "created_at": "2026-09-29T19:19:51.000Z",
-      "updated_at": "2026-09-29T19:20:33.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1542",
-      "user": "stephenokeefe",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "Cross-Cutting",
-      "team_name": "DARTS",
-      "environment": "PTL",
-      "start_date": "2026-09-29T00:00:00.000Z",
-      "end_date": null,
-      "justification": "Keep Jenkins up for release. Build taking longer than expected",
-      "change_jira_id": "218530",
-      "stay_on_late": "No",
-      "body": "### Change or Jira reference\n\n218530\n\n### Justification for exclusion?\n\nKeep Jenkins up for release. Build taking longer than expected\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nDARTS\n\n### Environment\n\nPTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n29-09-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n30-09-2026",
-      "cost": "£1.16"
     }
   ]
 }
