@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T22:47:04.993Z",
+  "last_updated": "2026-12-01T22:47:58.040Z",
   "total_issues": 50,
   "data": [
     {
@@ -26,10 +26,10 @@
     },
     {
       "id": 1600,
-      "title": "PCS deployments: skip AAT, Preview and PTL shutdown on 1 December",
+      "title": "PCS deployments: skip AAT, Preview and PTL shutdown on 1 December - ❌",
       "status": "cancelled",
       "created_at": "2026-12-01T19:34:27.000Z",
-      "updated_at": "2026-12-01T22:46:59.000Z",
+      "updated_at": "2026-12-01T22:47:41.000Z",
       "html_url": "https://github.com/hmcts/auto-shutdown/issues/1600",
       "user": "banderous",
       "labels": [
