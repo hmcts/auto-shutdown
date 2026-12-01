@@ -14,21 +14,5 @@
         "justification": "Need Jenkins to stay online while we run our pipelines",
         "bastion_required": false,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1596"
-    },
-    {
-        "form_review_date": "01-12-2026",
-        "start_date": "30-11-2026",
-        "end_date": "30-11-2026",
-        "request_type": "stop",
-        "environment": [
-            "AAT / Staging"
-        ],
-        "business_area": "cft",
-        "team_name": "Alex McAusland",
-        "change_jira_id": "Not provided",
-        "stay_on_late": "No",
-        "justification": "AAT is needed this evening. Please skip the 8pm shutdown on 30 November and allow the normal 11pm shutdown.",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1598"
     }
 ]
