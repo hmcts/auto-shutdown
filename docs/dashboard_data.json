@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-01T17:28:06.018Z",
+  "last_updated": "2026-12-01T17:29:01.126Z",
   "total_issues": 50,
   "data": [
     {
       "id": 1599,
       "title": "Auto shutdown exemption request - Probate OOH release - Expanding Intestacy",
-      "status": "pending",
+      "status": "auto-approved",
       "created_at": "2026-12-01T17:27:48.000Z",
-      "updated_at": "2026-12-01T17:28:00.000Z",
+      "updated_at": "2026-12-01T17:28:46.000Z",
       "html_url": "https://github.com/hmcts/auto-shutdown/issues/1599",
       "user": "FeliTam",
       "labels": [
-        "Processing"
+        "auto-approved"
       ],
       "business_area": "CFT",
       "team_name": "Probate",
@@ -22,7 +22,7 @@
       "change_jira_id": "CHG-0253889",
       "stay_on_late": "Yes",
       "body": "### Change or Jira reference\n\nCHG-0253889\n\n### Justification for exclusion?\n\nOOH major release\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nProbate\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [x] Bastion host required?\n\n### Skip shutdown start date\n\n08-12-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n08-03-2027",
-      "cost": null
+      "cost": "£368.88"
     },
     {
       "id": 1598,
