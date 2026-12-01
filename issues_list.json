@@ -50,5 +50,23 @@
         "justification": "Continue PCS deployments and PR builds this evening, including work on https://github.com/hmcts/pcs-api/pull/3349. PTL is needed for Jenkins, Preview / Dev for PR builds and AAT / Staging for deployment checks. Please skip the 8pm shutdown tonight and allow the normal 11pm shutdown.",
         "bastion_required": false,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1600"
+    },
+    {
+        "form_review_date": "02-12-2026",
+        "start_date": "01-12-2026",
+        "end_date": "01-12-2026",
+        "request_type": "stop",
+        "environment": [
+            "AAT / Staging",
+            " Preview / Dev",
+            " PTL"
+        ],
+        "business_area": "cft",
+        "team_name": "PCS (Possession Claims Service)",
+        "change_jira_id": "HDPI-9545",
+        "stay_on_late": "Yes",
+        "justification": "Keep AAT / Staging, Preview / Dev and PTL (Jenkins) available after 11pm tonight for ongoing PCS deployments, PR builds and deployment checks. This supersedes the 11pm cutoff in #1600 for 1 December.",
+        "bastion_required": false,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1601"
     }
 ]
