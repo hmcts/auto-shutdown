@@ -1,7 +1,30 @@
 {
-  "last_updated": "2026-12-02T19:58:06.141Z",
+  "last_updated": "2026-12-02T19:58:48.110Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1603,
+      "title": "Keep AAT, Preview and Jenkins available until 11pm on 2 December",
+      "status": "auto-approved",
+      "created_at": "2026-12-02T19:57:34.000Z",
+      "updated_at": "2026-12-02T19:58:33.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1603",
+      "user": "banderous",
+      "labels": [
+        "Processing",
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "PCS (Possession Claims Service)",
+      "environment": "AAT / Staging, Preview / Dev, PTL",
+      "start_date": "2026-12-02T00:00:00.000Z",
+      "end_date": "2026-12-02T00:00:00.000Z",
+      "justification": "AAT / Staging, Preview / Dev and PTL (Jenkins) are needed for evening work on 2 December. Please skip the 8pm shutdown and allow the normal 11pm shutdown.",
+      "change_jira_id": "Not provided",
+      "stay_on_late": "No",
+      "body": "### Change or Jira reference\n\nNot provided\n\n### Justification for exclusion?\n\nAAT / Staging, Preview / Dev and PTL (Jenkins) are needed for evening work on 2 December. Please skip the 8pm shutdown and allow the normal 11pm shutdown.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS (Possession Claims Service)\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n02-12-2026\n\n### Skip shutdown end date\n\n02-12-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n03-12-2026\n\n",
+      "cost": "£422.65"
+    },
     {
       "id": 1601,
       "title": "PCS HDPI-9545: keep AAT, Preview and Jenkins up overnight on 1 December",
@@ -1089,28 +1112,6 @@
       "stay_on_late": "Yes",
       "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/browse/RET-6655\n\n### Justification for exclusion?\n\nThe Employments Right Act goes live at midnight and whilst we have automated as much as we can, we want to keep the environments up just in case if a change is needed\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nET\n\n### Environment\n\nPTL, AAT / Staging, Preview / Dev\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n30-09-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n19-12-2026",
       "cost": "£363.65"
-    },
-    {
-      "id": 1543,
-      "title": "Out of hours release - Need STG environment for build to pass",
-      "status": "auto-approved",
-      "created_at": "2026-09-30T08:15:55.000Z",
-      "updated_at": "2026-09-30T08:16:55.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1543",
-      "user": "junaidiqbalmoj",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "Cross-Cutting",
-      "team_name": "CaTH",
-      "environment": "AAT / Staging",
-      "start_date": "2026-09-30T00:00:00.000Z",
-      "end_date": "2026-09-30T00:00:00.000Z",
-      "justification": "We need to merge couple of PRs which will take some time to merge. We need lower to run end to end tests otherwise PR will be failed and we will not be able to deploy the code to PROD",
-      "change_jira_id": "https://hmcts.atlassian.net/wiki/spaces/PUBH/pages/273962399/Release+10.0.1+-+Crown+Advanced+List",
-      "stay_on_late": "No",
-      "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/wiki/spaces/PUBH/pages/273962399/Release+10.0.1+-+Crown+Advanced+List\n\n### Justification for exclusion?\n\nWe need to merge couple of PRs which will take some time to merge. We need lower to run end to end tests otherwise PR will be failed and we will not be able to deploy the code to PROD\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nCaTH\n\n### Environment\n\nAAT / Staging\n\n### Do you require a Bastion host to be powered on?\n\n- [x] Bastion host required?\n\n### Skip shutdown start date\n\n30-09-2026\n\n### Skip shutdown end date\n\n30-09-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n30-09-2026",
-      "cost": "£23.51"
     }
   ]
 }
