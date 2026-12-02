@@ -1,8 +1,0 @@
-[
-  {
-    "id": "/subscriptions/fb084706-583f-4c9a-bdab-949aac66ba5c/resourceGroups/hmcts-hub-nonprodi/providers/Microsoft.Compute/virtualMachines/hmcts-hub-nonprodi-palo-ansible",
-    "resource": "hmcts-hub-nonprodi-palo-ansible",
-    "statusMessage": "VM: *hmcts-hub-nonprodi-palo-ansible* in Subscription: *fb084706-583f-4c9a-bdab-949aac66ba5c*  ResourceGroup: *hmcts-hub-nonprodi* is *VM running* state after *deallocate* action.",
-    "resourceType": "vm"
-  }
-]
