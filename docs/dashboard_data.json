@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-02T20:00:29.322Z",
+  "last_updated": "2026-12-02T20:01:46.671Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1604,
+      "title": "CFT AAT, Preview and Jenkins: skip 8pm shutdown until 11pm on 2 December",
+      "status": "auto-approved",
+      "created_at": "2026-12-02T20:00:07.000Z",
+      "updated_at": "2026-12-02T20:01:30.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1604",
+      "user": "banderous",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "PCS (Possession Claims Service)",
+      "environment": "AAT / Staging, Preview / Dev, PTL",
+      "start_date": "2026-12-02T00:00:00.000Z",
+      "end_date": "2026-12-02T00:00:00.000Z",
+      "justification": "AAT / Staging, Preview / Dev and PTL (Jenkins) are needed for evening work on 2 December. Please skip the 8pm shutdown and allow the normal 11pm shutdown.",
+      "change_jira_id": "Not provided",
+      "stay_on_late": "No",
+      "body": "### Change or Jira reference\n\nNot provided\n\n### Justification for exclusion?\n\nAAT / Staging, Preview / Dev and PTL (Jenkins) are needed for evening work on 2 December. Please skip the 8pm shutdown and allow the normal 11pm shutdown.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS (Possession Claims Service)\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n02-12-2026\n\n### Skip shutdown end date\n\n02-12-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n03-12-2026\n\n",
+      "cost": "£425.05"
+    },
     {
       "id": 1603,
       "title": "Keep AAT, Preview and Jenkins available until 11pm on 2 December",
@@ -1090,28 +1112,6 @@
       "stay_on_late": "Yes",
       "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/wiki/spaces/RSTR/pages/267477352/PRL-10.4.0+-+Amend+Elastic+Search+Index+Configuration+Release+Dashboard\n\n### Justification for exclusion?\n\nJenkins pipelines required out of hours for release\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPrivate Law\n\n### Environment\n\nAAT / Staging\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n13-10-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n14-10-2026",
       "cost": "£97.88"
-    },
-    {
-      "id": 1544,
-      "title": "ET ERA Changes",
-      "status": "auto-approved",
-      "created_at": "2026-09-30T11:32:52.000Z",
-      "updated_at": "2026-09-30T11:34:06.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1544",
-      "user": "hsjhita",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "CFT",
-      "team_name": "ET",
-      "environment": "PTL, AAT / Staging, Preview / Dev",
-      "start_date": "2026-09-30T00:00:00.000Z",
-      "end_date": null,
-      "justification": "The Employments Right Act goes live at midnight and whilst we have automated as much as we can, we want to keep the environments up just in case if a change is needed",
-      "change_jira_id": "https://hmcts.atlassian.net/browse/RET-6655",
-      "stay_on_late": "Yes",
-      "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/browse/RET-6655\n\n### Justification for exclusion?\n\nThe Employments Right Act goes live at midnight and whilst we have automated as much as we can, we want to keep the environments up just in case if a change is needed\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nET\n\n### Environment\n\nPTL, AAT / Staging, Preview / Dev\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n30-09-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n19-12-2026",
-      "cost": "£363.65"
     }
   ]
 }
