@@ -1,21 +1,5 @@
 [
     {
-        "form_review_date": "02-12-2026",
-        "start_date": "01-12-2026",
-        "end_date": "01-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "PTL"
-        ],
-        "business_area": "cross-cutting",
-        "team_name": "PDDA/PLatOps",
-        "change_jira_id": "CHG-0253536",
-        "stay_on_late": "No",
-        "justification": "Need Jenkins to stay online while we run our pipelines",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1596"
-    },
-    {
         "form_review_date": "08-03-2027",
         "start_date": "08-12-2026",
         "end_date": "08-12-2026",
@@ -32,23 +16,5 @@
         "justification": "OOH major release",
         "bastion_required": true,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1599"
-    },
-    {
-        "form_review_date": "02-12-2026",
-        "start_date": "01-12-2026",
-        "end_date": "01-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "AAT / Staging",
-            " Preview / Dev",
-            " PTL"
-        ],
-        "business_area": "cft",
-        "team_name": "PCS (Possession Claims Service)",
-        "change_jira_id": "HDPI-9545",
-        "stay_on_late": "Yes",
-        "justification": "Keep AAT / Staging, Preview / Dev and PTL (Jenkins) available after 11pm tonight for ongoing PCS deployments, PR builds and deployment checks. This supersedes the 11pm cutoff in #1600 for 1 December.",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1601"
     }
 ]
