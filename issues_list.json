@@ -16,5 +16,23 @@
         "justification": "OOH major release",
         "bastion_required": true,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1599"
+    },
+    {
+        "form_review_date": "03-12-2026",
+        "start_date": "02-12-2026",
+        "end_date": "02-12-2026",
+        "request_type": "stop",
+        "environment": [
+            "AAT / Staging",
+            " Preview / Dev",
+            " PTL"
+        ],
+        "business_area": "cft",
+        "team_name": "PCS (Possession Claims Service)",
+        "change_jira_id": "Not provided",
+        "stay_on_late": "Yes",
+        "justification": "AAT / Staging, Preview / Dev and PTL (Jenkins) are needed until 1am on 3 December for evening work. Please skip the scheduled shutdown on 2 December; the available past-11pm option keeps the environments running overnight.",
+        "bastion_required": false,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1602"
     }
 ]
