@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T19:58:48.110Z",
+  "last_updated": "2026-12-02T20:00:29.322Z",
   "total_issues": 50,
   "data": [
     {
@@ -7,7 +7,7 @@
       "title": "Keep AAT, Preview and Jenkins available until 11pm on 2 December",
       "status": "auto-approved",
       "created_at": "2026-12-02T19:57:34.000Z",
-      "updated_at": "2026-12-02T19:58:33.000Z",
+      "updated_at": "2026-12-02T19:59:47.000Z",
       "html_url": "https://github.com/hmcts/auto-shutdown/issues/1603",
       "user": "banderous",
       "labels": [
