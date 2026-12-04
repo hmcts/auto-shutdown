@@ -1,17 +1,18 @@
 {
-  "last_updated": "2026-12-04T20:16:04.844Z",
+  "last_updated": "2026-12-04T20:23:04.479Z",
   "total_issues": 50,
   "data": [
     {
       "id": 1607,
-      "title": "Opal",
-      "status": "auto-approved",
+      "title": "Opal - ❌",
+      "status": "cancelled",
       "created_at": "2026-12-04T20:14:58.000Z",
-      "updated_at": "2026-12-04T20:15:53.000Z",
+      "updated_at": "2026-12-04T20:22:48.000Z",
       "html_url": "https://github.com/hmcts/auto-shutdown/issues/1607",
       "user": "Ben-Edwards-cgi",
       "labels": [
-        "auto-approved"
+        "auto-approved",
+        "cancel"
       ],
       "business_area": "Cross-Cutting",
       "team_name": "Opal",
