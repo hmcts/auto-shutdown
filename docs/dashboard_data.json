@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-04T20:15:12.842Z",
+  "last_updated": "2026-12-04T20:16:04.844Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1607,
+      "title": "Opal",
+      "status": "auto-approved",
+      "created_at": "2026-12-04T20:14:58.000Z",
+      "updated_at": "2026-12-04T20:15:53.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1607",
+      "user": "Ben-Edwards-cgi",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "Cross-Cutting",
+      "team_name": "Opal",
+      "environment": "AAT / Staging, Preview / Dev, PTL",
+      "start_date": "2026-12-04T00:00:00.000Z",
+      "end_date": "2026-12-04T00:00:00.000Z",
+      "justification": "Need to finish some builds before SIT testing",
+      "change_jira_id": "",
+      "stay_on_late": "No",
+      "body": "### Change or Jira reference\n\nN/A\n\n### Justification for exclusion?\n\nNeed to finish some builds before SIT testing\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nOpal\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n04-12-2026\n\n### Skip shutdown end date\n\n04-12-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n04-12-2026",
+      "cost": "£22.97"
+    },
     {
       "id": 1606,
       "title": "Opal",
@@ -1090,28 +1112,6 @@
       "stay_on_late": "Yes",
       "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/browse/FPVTL-3388\n\n### Justification for exclusion?\n\nOOH release\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPrivate Law\n\n### Environment\n\nAAT / Staging\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n06-10-2026\n\n### Skip shutdown end date\n\n06-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n07-10-2026",
       "cost": "£98.48"
-    },
-    {
-      "id": 1547,
-      "title": "TT Postgres update",
-      "status": "auto-approved",
-      "created_at": "2026-10-05T16:33:12.000Z",
-      "updated_at": "2026-10-05T16:34:11.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1547",
-      "user": "npv0",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "CFT",
-      "team_name": "TTPET",
-      "environment": "AAT / Staging, Preview / Dev, PTL",
-      "start_date": "2026-10-05T00:00:00.000Z",
-      "end_date": null,
-      "justification": "Jenkins required",
-      "change_jira_id": "CHG-0218320",
-      "stay_on_late": "No",
-      "body": "### Change or Jira reference\n\nCHG-0218320\n\n### Justification for exclusion?\n\nJenkins required\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nTTPET\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n05-10-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n05-12-2026",
-      "cost": "£340.69"
     }
   ]
 }
