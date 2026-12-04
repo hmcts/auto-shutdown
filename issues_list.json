@@ -16,5 +16,23 @@
         "justification": "OOH major release",
         "bastion_required": true,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1599"
+    },
+    {
+        "form_review_date": "04-12-2026",
+        "start_date": "04-12-2026",
+        "end_date": "04-12-2026",
+        "request_type": "stop",
+        "environment": [
+            "PTL",
+            " Sandbox",
+            " Preview / Dev"
+        ],
+        "business_area": "cross-cutting",
+        "team_name": "Opal",
+        "change_jira_id": "N/A",
+        "stay_on_late": "No",
+        "justification": "Need to finish some builds before SIT testing",
+        "bastion_required": false,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1606"
     }
 ]

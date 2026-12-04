@@ -2605,3 +2605,9 @@
 19:46:16 ---------------------------------------------- 
 19:46:16 Running az graph query... 
 19:46:17 az graph query complete 
+19:30:57 ---------------------------------------------- 
+19:30:57 Running az graph query... 
+19:31:02 az graph query complete 
+19:31:13 ---------------------------------------------- 
+19:31:13 Running az graph query... 
+19:31:14 az graph query complete 
