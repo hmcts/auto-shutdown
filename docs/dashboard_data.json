@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-08T16:34:54.292Z",
+  "last_updated": "2026-12-08T16:35:44.456Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1611,
+      "title": "Upgrade TM postgres primary DB",
+      "status": "auto-approved",
+      "created_at": "2026-12-08T16:34:35.000Z",
+      "updated_at": "2026-12-08T16:35:26.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1611",
+      "user": "MartinYSpasov",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "Task Management",
+      "environment": "AAT / Staging, Preview / Dev",
+      "start_date": "2026-12-09T00:00:00.000Z",
+      "end_date": null,
+      "justification": "This will be CI/CD upgrade so we will need aat env",
+      "change_jira_id": "https://hmcts.haloitsm.com/ticket?id=257032",
+      "stay_on_late": "Yes",
+      "body": "### Change or Jira reference\n\nhttps://hmcts.haloitsm.com/ticket?id=257032\n\n### Justification for exclusion?\n\nThis will be CI/CD upgrade so we will need aat env\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nTask Management\n\n### Environment\n\nAAT / Staging, Preview / Dev\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n09/12/2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n10/12/2026",
+      "cost": "£478.4"
+    },
     {
       "id": 1610,
       "title": "PR-1609",
@@ -1092,28 +1114,6 @@
       "stay_on_late": "Yes",
       "body": "### Change or Jira reference\n\nHDPI-9106\n\n### Justification for exclusion?\n\nContinuing PCS ExUI Welsh translation work needs AAT, Preview and PTL (Jenkins) up past the default 8pm shutdown tonight, running past 11pm.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS (Possession Claims Service)\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n14-10-2026\n\n### Skip shutdown end date\n\n14-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n14-10-2026\n",
       "cost": "£438.07"
-    },
-    {
-      "id": 1550,
-      "title": "Auto shutdown exemption request: PCS HDPI-9106 ExUI Welsh (AAT, Preview, PTL) 12 Oct",
-      "status": "auto-approved",
-      "created_at": "2026-10-12T18:18:22.000Z",
-      "updated_at": "2026-10-12T18:19:12.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1550",
-      "user": "arun-hmcts",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "CFT",
-      "team_name": "PCS (Possession Claims Service)",
-      "environment": "AAT / Staging, Preview / Dev, PTL",
-      "start_date": "2026-10-12T00:00:00.000Z",
-      "end_date": "2026-10-12T00:00:00.000Z",
-      "justification": "Continuing PCS ExUI Welsh translation work needs AAT, Preview and PTL (Jenkins) up past the default 8pm shutdown tonight, running past 11pm.",
-      "change_jira_id": "HDPI-9106",
-      "stay_on_late": "Yes",
-      "body": "### Change or Jira reference\n\nHDPI-9106\n\n### Justification for exclusion?\n\nContinuing PCS ExUI Welsh translation work needs AAT, Preview and PTL (Jenkins) up past the default 8pm shutdown tonight, running past 11pm.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS (Possession Claims Service)\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n12-10-2026\n\n### Skip shutdown end date\n\n12-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n12-10-2026\n",
-      "cost": "£351.96"
     }
   ]
 }
