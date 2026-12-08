@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-08T11:36:40.141Z",
+  "last_updated": "2026-12-08T11:37:38.249Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1608,
+      "title": "Skip shutdown as Probate has Migration to run and also a CI/CD changes on PROD",
+      "status": "auto-approved",
+      "created_at": "2026-12-08T11:36:24.000Z",
+      "updated_at": "2026-12-08T11:37:25.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1608",
+      "user": "udaydenduluri23",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "Probate",
+      "environment": "Preview / Dev, AAT / Staging, PTL",
+      "start_date": "2026-12-09T00:00:00.000Z",
+      "end_date": "2026-12-09T00:00:00.000Z",
+      "justification": "OOH Data Migration Release",
+      "change_jira_id": "CHG-0256655",
+      "stay_on_late": "Yes",
+      "body": "### Change or Jira reference\n\nCHG-0256655\n\n### Justification for exclusion?\n\nOOH Data Migration Release\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nProbate\n\n### Environment\n\nPreview / Dev, AAT / Staging, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n09-12-2026\n\n### Skip shutdown end date\n\n09-12-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n10-12-2026",
+      "cost": "£362.89"
+    },
     {
       "id": 1607,
       "title": "Opal - ❌",
@@ -1091,28 +1113,6 @@
       "stay_on_late": "Yes",
       "body": "### Change or Jira reference\n\nHDPI-9156\n\n### Justification for exclusion?\n\nInvestigating intermittent pcs-api master build failures on PCS-staging needs AAT, Preview and PTL (Jenkins) up overnight, from today until 8am tomorrow (Thursday 8 Oct), past the default 8pm shutdown.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS (Possession Claims Service)\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n07-10-2026\n\n### Skip shutdown end date\n\n07-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n07-10-2026\n",
       "cost": "£421.46"
-    },
-    {
-      "id": 1548,
-      "title": "OOH release for PRL RichText feature in Orders journeys",
-      "status": "auto-approved",
-      "created_at": "2026-10-06T08:41:16.000Z",
-      "updated_at": "2026-10-06T08:42:09.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1548",
-      "user": "sanjayparekh-hmcts",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "CFT",
-      "team_name": "Private Law",
-      "environment": "AAT / Staging",
-      "start_date": "2026-10-06T00:00:00.000Z",
-      "end_date": "2026-10-06T00:00:00.000Z",
-      "justification": "OOH release",
-      "change_jira_id": "https://hmcts.atlassian.net/browse/FPVTL-3388",
-      "stay_on_late": "Yes",
-      "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/browse/FPVTL-3388\n\n### Justification for exclusion?\n\nOOH release\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPrivate Law\n\n### Environment\n\nAAT / Staging\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n06-10-2026\n\n### Skip shutdown end date\n\n06-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n07-10-2026",
-      "cost": "£98.48"
     }
   ]
 }
