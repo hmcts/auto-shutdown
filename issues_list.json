@@ -34,5 +34,22 @@
         "justification": "OOH Data Migration Release",
         "bastion_required": false,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1608"
+    },
+    {
+        "form_review_date": "10/12/2026",
+        "start_date": "09-12-2026",
+        "end_date": "09-12-2026",
+        "request_type": "stop",
+        "environment": [
+            "AAT / Staging",
+            " Preview / Dev"
+        ],
+        "business_area": "cft",
+        "team_name": "Task Management",
+        "change_jira_id": "https://hmcts.haloitsm.com/ticket?id=257032",
+        "stay_on_late": "Yes",
+        "justification": "This will be CI/CD upgrade so we will need aat env",
+        "bastion_required": false,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1611"
     }
 ]
