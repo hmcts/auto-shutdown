@@ -51,5 +51,21 @@
         "justification": "This will be CI/CD upgrade so we will need aat env",
         "bastion_required": false,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1611"
+    },
+    {
+        "form_review_date": "11-12-2026",
+        "start_date": "10-12-2026",
+        "end_date": "11-12-2026",
+        "request_type": "stop",
+        "environment": [
+            "AAT / Staging"
+        ],
+        "business_area": "cross-cutting",
+        "team_name": "FACT",
+        "change_jira_id": "https://hmcts.atlassian.net/wiki/spaces/RSTR/pages/267482040/FaCT+-+Rel+3.0.0+-+Rewrite+Citizen+Admin+Release+Dashboard",
+        "stay_on_late": "No",
+        "justification": "We have a planned large release (see the change or jira reference) and therefore need this applied.",
+        "bastion_required": true,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1612"
     }
 ]
