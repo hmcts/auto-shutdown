@@ -1,23 +1,5 @@
 [
     {
-        "form_review_date": "10-12-2026",
-        "start_date": "09-12-2026",
-        "end_date": "09-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "Preview / Dev",
-            " AAT / Staging",
-            " PTL"
-        ],
-        "business_area": "cft",
-        "team_name": "Probate",
-        "change_jira_id": "CHG-0256655",
-        "stay_on_late": "Yes",
-        "justification": "OOH Data Migration Release",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1608"
-    },
-    {
         "form_review_date": "10/12/2026",
         "start_date": "09-12-2026",
         "end_date": "09-12-2026",
