@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-09T16:35:34.311Z",
+  "last_updated": "2026-12-09T16:36:27.321Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1613,
+      "title": "Skip auto-shutdown for demo & preview",
+      "status": "auto-approved",
+      "created_at": "2026-12-09T16:35:17.000Z",
+      "updated_at": "2026-12-09T16:36:14.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1613",
+      "user": "gokul-sol",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "SSCS",
+      "environment": "Demo, Preview / Dev, PTL",
+      "start_date": "2026-12-09T00:00:00.000Z",
+      "end_date": null,
+      "justification": "Automation tests need to be fixed for XUI SRT sign off",
+      "change_jira_id": "https://hmcts.atlassian.net/browse/SSCSCI-2898",
+      "stay_on_late": "Yes",
+      "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/browse/SSCSCI-2898\n\n### Justification for exclusion?\n\nAutomation tests need to be fixed for XUI SRT sign off\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nSSCS\n\n### Environment\n\nDemo, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n09-12-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n10-12-2026",
+      "cost": "£408.87"
+    },
     {
       "id": 1612,
       "title": "Fact-3.0.0 Release for 10th Dec",
@@ -1092,28 +1114,6 @@
       "stay_on_late": "Yes",
       "body": "### Change or Jira reference\n\nN/A\n\n### Justification for exclusion?\n\nXUI Soak Test for Node Options Change\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPerformance Test\n\n### Environment\n\nTest / Perftest\n\n### Do you require a Bastion host to be powered on?\n\n- [x] Bastion host required?\n\n### Skip shutdown start date\n\n16-10-2026\n\n### Skip shutdown end date\n\n18-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n19-10-2026",
       "cost": "£1,069.8"
-    },
-    {
-      "id": 1552,
-      "title": "Auto shutdown exemption request: PCS HDPI-9106 ExUI Welsh (AAT, Preview, PTL) 15 Oct",
-      "status": "auto-approved",
-      "created_at": "2026-10-15T18:37:47.000Z",
-      "updated_at": "2026-10-15T18:38:41.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1552",
-      "user": "arun-hmcts",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "CFT",
-      "team_name": "PCS (Possession Claims Service)",
-      "environment": "AAT / Staging, Preview / Dev, PTL",
-      "start_date": "2026-10-15T00:00:00.000Z",
-      "end_date": "2026-10-15T00:00:00.000Z",
-      "justification": "Continuing PCS ExUI Welsh translation work needs AAT, Preview and PTL (Jenkins) up past the default 8pm shutdown tonight, running past 11pm.",
-      "change_jira_id": "HDPI-9106",
-      "stay_on_late": "Yes",
-      "body": "### Change or Jira reference\n\nHDPI-9106\n\n### Justification for exclusion?\n\nContinuing PCS ExUI Welsh translation work needs AAT, Preview and PTL (Jenkins) up past the default 8pm shutdown tonight, running past 11pm.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS (Possession Claims Service)\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n15-10-2026\n\n### Skip shutdown end date\n\n15-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n15-10-2026\n",
-      "cost": "£429.17"
     }
   ]
 }
