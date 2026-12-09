@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T16:36:27.321Z",
+  "last_updated": "2026-12-09T18:05:30.772Z",
   "total_issues": 50,
   "data": [
     {
@@ -93,14 +93,15 @@
     },
     {
       "id": 1608,
-      "title": "Skip shutdown as Probate has Migration to run and also a CI/CD changes on PROD",
-      "status": "auto-approved",
+      "title": "Skip shutdown as Probate has Migration to run and also a CI/CD changes on PROD - ❌",
+      "status": "cancelled",
       "created_at": "2026-12-08T11:36:24.000Z",
-      "updated_at": "2026-12-08T11:37:25.000Z",
+      "updated_at": "2026-12-09T18:05:13.000Z",
       "html_url": "https://github.com/hmcts/auto-shutdown/issues/1608",
       "user": "udaydenduluri23",
       "labels": [
-        "auto-approved"
+        "auto-approved",
+        "cancel"
       ],
       "business_area": "CFT",
       "team_name": "Probate",
