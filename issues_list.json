@@ -1,22 +1,5 @@
 [
     {
-        "form_review_date": "10/12/2026",
-        "start_date": "09-12-2026",
-        "end_date": "09-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "AAT / Staging",
-            " Preview / Dev"
-        ],
-        "business_area": "cft",
-        "team_name": "Task Management",
-        "change_jira_id": "https://hmcts.haloitsm.com/ticket?id=257032",
-        "stay_on_late": "Yes",
-        "justification": "This will be CI/CD upgrade so we will need aat env",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1611"
-    },
-    {
         "form_review_date": "11-12-2026",
         "start_date": "10-12-2026",
         "end_date": "11-12-2026",
@@ -31,23 +14,5 @@
         "justification": "We have a planned large release (see the change or jira reference) and therefore need this applied.",
         "bastion_required": true,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1612"
-    },
-    {
-        "form_review_date": "10-12-2026",
-        "start_date": "09-12-2026",
-        "end_date": "09-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "Demo",
-            " Preview / Dev",
-            " PTL"
-        ],
-        "business_area": "cft",
-        "team_name": "SSCS",
-        "change_jira_id": "https://hmcts.atlassian.net/browse/SSCSCI-2898",
-        "stay_on_late": "Yes",
-        "justification": "Automation tests need to be fixed for XUI SRT sign off",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1613"
     }
 ]
