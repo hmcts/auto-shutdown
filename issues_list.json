@@ -14,5 +14,21 @@
         "justification": "We have a planned large release (see the change or jira reference) and therefore need this applied.",
         "bastion_required": true,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1612"
+    },
+    {
+        "form_review_date": "16-12-2026",
+        "start_date": "15-12-2026",
+        "end_date": "15-12-2026",
+        "request_type": "stop",
+        "environment": [
+            "PTL"
+        ],
+        "business_area": "cft",
+        "team_name": "PDDA",
+        "change_jira_id": "DTSPO-35830",
+        "stay_on_late": "No",
+        "justification": "Need to run jenkins jobs OOH",
+        "bastion_required": false,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1614"
     }
 ]
