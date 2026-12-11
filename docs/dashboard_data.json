@@ -1,7 +1,30 @@
 {
-  "last_updated": "2026-12-11T08:12:16.535Z",
+  "last_updated": "2026-12-11T08:12:43.343Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1615,
+      "title": "PDDA OOH work",
+      "status": "auto-approved",
+      "created_at": "2026-12-11T08:11:50.000Z",
+      "updated_at": "2026-12-11T08:12:30.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1615",
+      "user": "jordankainos",
+      "labels": [
+        "Processing",
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "PDDA",
+      "environment": "Sandbox",
+      "start_date": "2026-12-15T00:00:00.000Z",
+      "end_date": null,
+      "justification": "Need to deploy to sandbox",
+      "change_jira_id": "DTSPO-35830",
+      "stay_on_late": "No",
+      "body": "### Change or Jira reference\n\nDTSPO-35830\n\n### Justification for exclusion?\n\nNeed to deploy to sandbox\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPDDA\n\n### Environment\n\nSandbox\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n15-12-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n16-12-2026",
+      "cost": "£13.79"
+    },
     {
       "id": 1614,
       "title": "PDDA OOH work",
@@ -1093,28 +1116,6 @@
       "stay_on_late": "No",
       "body": "### Change or Jira reference\n\nDTSCCI-6741\n\n### Justification for exclusion?\n\nconducting the civil data store migration performance test\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nperformance test\n\n### Environment\n\nTest / Perftest\n\n### Do you require a Bastion host to be powered on?\n\n- [x] Bastion host required?\n\n### Skip shutdown start date\n\n19-10-2026\n\n### Skip shutdown end date\n\n21-10-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n22-10-2026",
       "cost": "£368.57"
-    },
-    {
-      "id": 1554,
-      "title": "Opal Go live weekend Release 1a",
-      "status": "auto-approved",
-      "created_at": "2026-10-16T13:42:34.000Z",
-      "updated_at": "2026-10-16T13:43:37.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1554",
-      "user": "Ben-Edwards-cgi",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "Cross-Cutting",
-      "team_name": "opal",
-      "environment": "Preview / Dev, AAT / Staging, Demo, PTL",
-      "start_date": "2026-10-16T00:00:00.000Z",
-      "end_date": "2026-10-18T00:00:00.000Z",
-      "justification": "Need environment up to support go live activities",
-      "change_jira_id": "",
-      "stay_on_late": "Yes",
-      "body": "### Change or Jira reference\n\nN/A\n\n### Justification for exclusion?\n\nNeed environment up to support go live activities\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nopal\n\n### Environment\n\nPreview / Dev, AAT / Staging, Demo, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [x] Bastion host required?\n\n### Skip shutdown start date\n\n16/10/2026\n\n### Skip shutdown end date\n\n18/10/2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n16/10/2026",
-      "cost": "£701.12"
     }
   ]
 }
