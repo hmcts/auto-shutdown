@@ -32,5 +32,22 @@
         "justification": "OOH Data Migration Release",
         "bastion_required": false,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1617"
+    },
+    {
+        "form_review_date": "16/12/2026",
+        "start_date": "15-12-2026",
+        "end_date": "15-12-2026",
+        "request_type": "stop",
+        "environment": [
+            "AAT / Staging",
+            " Preview / Dev"
+        ],
+        "business_area": "cft",
+        "team_name": "Task Management",
+        "change_jira_id": "https://hmcts.haloitsm.com/tickets?area=3&mainview=myviews&viewid=2&selid=1&sellevel=1&selparentid=All%20My%20Lists&id=260717",
+        "stay_on_late": "No",
+        "justification": "Upgrade DB outside working hours via CI/CD",
+        "bastion_required": false,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1618"
     }
 ]
