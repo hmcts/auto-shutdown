@@ -1,7 +1,29 @@
 {
-  "last_updated": "2026-12-15T15:28:24.457Z",
+  "last_updated": "2026-12-15T15:29:18.524Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1620,
+      "title": "PAY-8817: Real-Time PBA Release Out of Hours",
+      "status": "auto-approved",
+      "created_at": "2026-12-15T15:28:06.000Z",
+      "updated_at": "2026-12-15T15:29:09.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1620",
+      "user": "davejones74",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "Fee and Payments",
+      "environment": "AAT / Staging, Preview / Dev, PTL",
+      "start_date": "2026-12-16T00:00:00.000Z",
+      "end_date": null,
+      "justification": "Real-Time PBA update on the Liberata side requires downtime, therefore fee and payment update has to be after 8:00 PM.",
+      "change_jira_id": "https://hmcts.haloitsm.com/ticket?id=262917",
+      "stay_on_late": "Yes",
+      "body": "### Change or Jira reference\n\nhttps://hmcts.haloitsm.com/ticket?id=262917\n\n### Justification for exclusion?\n\nReal-Time PBA update on the Liberata side requires downtime, therefore fee and payment update has to be after 8:00 PM.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nFee and Payments\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [x] Bastion host required?\n\n### Skip shutdown start date\n\n16-12-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n18-12-2026",
+      "cost": "£365.28"
+    },
     {
       "id": 1619,
       "title": "CFT AAT, Preview and Jenkins: skip 8pm shutdown until 11pm on 14 December",
@@ -1094,28 +1116,6 @@
       "stay_on_late": "Yes",
       "body": "### Change or Jira reference\n\nN/A\n\n### Justification for exclusion?\n\nNeed environment up to continue CCF epic delivery\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nopal\n\n### Environment\n\nPreview / Dev, AAT / Staging, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n23-10-2026\n\n### Skip shutdown end date\n\n25-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n23-10-2026",
       "cost": "£484.95"
-    },
-    {
-      "id": 1559,
-      "title": "Financial Remedy Global Search Release",
-      "status": "auto-approved",
-      "created_at": "2026-10-23T10:39:30.000Z",
-      "updated_at": "2026-10-23T10:40:20.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1559",
-      "user": "raghera",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "CFT",
-      "team_name": "Financial Remedy",
-      "environment": "Preview / Dev, AAT / Staging, PTL",
-      "start_date": "2026-10-28T00:00:00.000Z",
-      "end_date": null,
-      "justification": "To run pipelines for the FR Global Search release",
-      "change_jira_id": "https://hmcts.atlassian.net/browse/DFR-5042",
-      "stay_on_late": "Yes",
-      "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/browse/DFR-5042\n\n### Justification for exclusion?\n\nTo run pipelines for the FR Global Search release\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nFinancial Remedy\n\n### Environment\n\nPreview / Dev, AAT / Staging, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n28-10-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n30-10-2026",
-      "cost": "£457.05"
     }
   ]
 }
