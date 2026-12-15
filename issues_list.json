@@ -16,24 +16,6 @@
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1614"
     },
     {
-        "form_review_date": "15-12-2026",
-        "start_date": "14-12-2026",
-        "end_date": "14-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "Preview / Dev",
-            " AAT / Staging",
-            " PTL"
-        ],
-        "business_area": "cft",
-        "team_name": "Probate",
-        "change_jira_id": "CHG-0256655",
-        "stay_on_late": "Yes",
-        "justification": "OOH Data Migration Release",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1617"
-    },
-    {
         "form_review_date": "16/12/2026",
         "start_date": "15-12-2026",
         "end_date": "15-12-2026",
@@ -49,24 +31,6 @@
         "justification": "Upgrade DB outside working hours via CI/CD",
         "bastion_required": false,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1618"
-    },
-    {
-        "form_review_date": "15-12-2026",
-        "start_date": "14-12-2026",
-        "end_date": "14-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "AAT / Staging",
-            " Preview / Dev",
-            " PTL"
-        ],
-        "business_area": "cft",
-        "team_name": "PCS (Possession Claims Service)",
-        "change_jira_id": "Not provided",
-        "stay_on_late": "No",
-        "justification": "AAT / Staging, Preview / Dev and PTL (Jenkins) are needed for evening work on 14 December. Please skip the 8pm shutdown and allow the normal 11pm shutdown.",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1619"
     },
     {
         "form_review_date": "18-12-2026",
