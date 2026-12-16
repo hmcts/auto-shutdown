@@ -1,38 +1,5 @@
 [
     {
-        "form_review_date": "16-12-2026",
-        "start_date": "15-12-2026",
-        "end_date": "15-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "PTL"
-        ],
-        "business_area": "cft",
-        "team_name": "PDDA",
-        "change_jira_id": "DTSPO-35830",
-        "stay_on_late": "No",
-        "justification": "Need to run jenkins jobs OOH",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1614"
-    },
-    {
-        "form_review_date": "16/12/2026",
-        "start_date": "15-12-2026",
-        "end_date": "15-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "AAT / Staging",
-            " Preview / Dev"
-        ],
-        "business_area": "cft",
-        "team_name": "Task Management",
-        "change_jira_id": "https://hmcts.haloitsm.com/tickets?area=3&mainview=myviews&viewid=2&selid=1&sellevel=1&selparentid=All%20My%20Lists&id=260717",
-        "stay_on_late": "No",
-        "justification": "Upgrade DB outside working hours via CI/CD",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1618"
-    },
-    {
         "form_review_date": "18-12-2026",
         "start_date": "16-12-2026",
         "end_date": "16-12-2026",
@@ -49,23 +16,5 @@
         "justification": "Real-Time PBA update on the Liberata side requires downtime, therefore fee and payment update has to be after 8:00 PM.",
         "bastion_required": true,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1620"
-    },
-    {
-        "form_review_date": "16-12-2026",
-        "start_date": "15-12-2026",
-        "end_date": "15-12-2026",
-        "request_type": "stop",
-        "environment": [
-            "AAT / Staging",
-            " Preview / Dev",
-            " PTL"
-        ],
-        "business_area": "cft",
-        "team_name": "PCS (Possession Claims Service)",
-        "change_jira_id": "Not provided",
-        "stay_on_late": "Yes",
-        "justification": "AAT / Staging, Preview / Dev and PTL (Jenkins) are needed for evening work on 15 December, running until around 1am. Please skip the 8pm shutdown.",
-        "bastion_required": false,
-        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1621"
     }
 ]
