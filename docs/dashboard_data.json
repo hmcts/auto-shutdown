@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T11:32:20.003Z",
+  "last_updated": "2026-12-19T07:04:51.165Z",
   "total_issues": 50,
   "data": [
     {
@@ -294,11 +294,10 @@
       "title": "PR-1609",
       "status": "auto-approved",
       "created_at": "2026-12-08T13:54:06.000Z",
-      "updated_at": "2026-12-18T11:32:03.000Z",
+      "updated_at": "2026-12-18T11:35:53.000Z",
       "html_url": "https://github.com/hmcts/auto-shutdown/issues/1610",
       "user": "hmcts-platform-operations",
       "labels": [
-        "Processing",
         "auto-approved",
         "pull-request"
       ],
