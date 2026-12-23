@@ -105,5 +105,24 @@
         "justification": "The preview/dev environment is used by our team for development and testing, and our developers are working through the change freeze period. It is a huge burden to our development team to have to turn it on manually every morning",
         "bastion_required": false,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1629"
+    },
+    {
+        "form_review_date": "31-12-2026",
+        "start_date": "29-12-2026",
+        "end_date": "31-12-2026",
+        "request_type": "stop",
+        "environment": [
+            "PTL",
+            " AAT / Staging",
+            " ITHC",
+            " Preview / Dev"
+        ],
+        "business_area": "cross-cutting",
+        "team_name": "Opal",
+        "change_jira_id": "N/A",
+        "stay_on_late": "No",
+        "justification": "working during christmas period",
+        "bastion_required": false,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1630"
     }
 ]
