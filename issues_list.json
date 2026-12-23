@@ -57,5 +57,21 @@
         "justification": "Dev environments need to be up and running during working hours",
         "bastion_required": false,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1626"
+    },
+    {
+        "form_review_date": "04-01-2027",
+        "start_date": "24-12-2026",
+        "end_date": "04-01-2027",
+        "request_type": "stop",
+        "environment": [
+            "Demo"
+        ],
+        "business_area": "cross-cutting",
+        "team_name": "PRE",
+        "change_jira_id": "S28-5309",
+        "stay_on_late": "No",
+        "justification": "The demo environment is used by the end users of PRE for training. They have requested it be kept on during the change freeze period. It is a huge burden to our development team to have to turn it on manually every morning",
+        "bastion_required": false,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1627"
     }
 ]
