@@ -89,5 +89,21 @@
         "justification": "The staging environment is used by our team for development and testing, and our developers are working through the change freeze period. It is a huge burden to our development team to have to turn it on manually every morning",
         "bastion_required": false,
         "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1628"
+    },
+    {
+        "form_review_date": "04-01-2027",
+        "start_date": "24-12-2026",
+        "end_date": "04-01-2027",
+        "request_type": "stop",
+        "environment": [
+            "Preview / Dev"
+        ],
+        "business_area": "cross-cutting",
+        "team_name": "PRE",
+        "change_jira_id": "S28-5309",
+        "stay_on_late": "No",
+        "justification": "The preview/dev environment is used by our team for development and testing, and our developers are working through the change freeze period. It is a huge burden to our development team to have to turn it on manually every morning",
+        "bastion_required": false,
+        "issue_link": "https://github.com/hmcts/auto-shutdown/issues/1629"
     }
 ]
